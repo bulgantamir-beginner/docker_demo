@@ -1,0 +1,26 @@
+Ubuntu ашиглаж байгаа бол докер суулгах:
+curl -fsSL https://get.docker.com | sh
+
+Windows ашиглаж байгаа бол докер суулгах:
+https://www.docker.com/products/docker-desktop
+
+Орчиныг бэлдэх:
+docker compose up --build
+
+Асаах:
+docker compose up
+
+Унтраах:
+docker compose down
+
+Устгах:
+docker compose down -v --rmi all
+
+Үлдэгдэлийг цэвэрлэх:
+
+docker system prune -a
+
+Зөвхөн python flask дээр хийгдсэн апп дээр хамаатай.
+docker compose exec app flask db init
+docker compose exec app flask db migrate -m "initial"
+docker compose exec app flask db upgrade
